@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Imperiale</title>
+    <link rel="stylesheet" href="styleCadastro.css">
+</head>
+
+<body>
+    <video class="video-fundo" autoplay muted loop playsinline>
+        <source src="../../assets/video/bgCadastroVideo.mp4" type="video/mp4">
+    </video>
+
+    <div class="manta-Escura">
+        <main class="container-cadastro">
+        <div class="imagem-cadastro">
+            <img src="../../assets/image/cafeteria2.jpg" alt="Café artesanal da Imperiale">
+            <div class="texto-imagem">
+                <h2>Uma pausa,</h2>
+                <p>um prazer.</p>
+            </div>
+        </div>
+
+        <section>
+            <div class="container-logo">
+                <img class="logo" src="../../assets/image/logo-imperiale.png" alt="Logo Imperiale">
+                <div class="titulos-logo">
+                    <h1>IMPERIALE</h1>
+                    <h2>Cafeteria Artesanal</h2>
+                </div>
+            </div>
+
+            <h3>Crie sua conta</h3>
+            <p>Faça parte da nossa experiência.</p>
+
+            <form id="formCadastro">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" autocomplete="new-password" minlength="8" required>
+
+                <label for="dataNascimento">Data de nascimento</label>
+                <input type="date" id="dataNascimento" name="dataNascimento" required>
+
+                <label for="preferencias">Preferências de produtos</label>
+                <select id="preferencias" name="preferencias" required>
+                    <option value="" disabled selected>
+                        Selecione sua preferência
+                    </option>
+                    <option value="cafes-especiais">
+                        Cafés especiais
+                    </option>
+                    <option value="graos">
+                        Café em grãos
+                    </option>
+                    <option value="acessorios">
+                        Xícaras e acessórios
+                    </option>
+                    <option value="todos">
+                        Todos os produtos
+                    </option>
+                </select>
+
+                <button type="submit">CADASTRAR CONTA</button>
+
+            </form>
+
+            <p class="texto-conta">
+                Já possui uma conta?
+                <a href="../login/Login.html">Entre aqui!</a>
+            </p>
+
+        </section>
+    </main>
+    </div>
+    <script src="scriptsCadastro.js"></script>
+</body>
+</html>

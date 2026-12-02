@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Imperiale</title>
+    <link rel="stylesheet" href="styleLogin.css">
+</head>
+
+<body>
+    <video class="video-fundo" autoplay muted loop playsinline>
+        <source src="../../assets/video/bgLoginVideo.mp4" type="video/mp4">
+    </video>
+    <div class="manta-Escura">
+        <main class="container-login">
+        <div class="imagem-login">
+            <img src="../../assets/image/cafeteria.jpg" alt="Café artesanal da Imperiale">
+
+            <div class="texto-imagem">
+                <h2>Uma pausa, um prazer.</h2>
+                <p>Seu momento especial começa aqui.</p>
+            </div>
+        </div>
+
+        <section>
+            <img class="logo"
+                src="../../assets/image/logo-imperiale.png" alt="Logo Imperiale">
+            <h1>IMPERIALE</h1>
+            <h2>Bem-vindo de volta!</h2>
+            <p>Entre para conhecer nossa experiência.</p>
+
+            <form id="formLogin">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail" autocomplete="email" required>
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+                <button type="submit">ENTRAR</button>
+            </form>
+
+            <p>Ainda não possui uma conta?</p>
+            <a href="../cadastro/cadastro.html">Cadastre-se</a>
+            <a href="../../index.html">Voltar à página inicial</a>
+        </section>
+    </main>
+    </div>
+    <script src="scriptsLogin.js"></script>
+
+</body>
+</html>
